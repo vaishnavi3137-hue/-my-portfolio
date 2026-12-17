@@ -1,28 +1,20 @@
-# Vaishnavi S — Portfolio Website
+Welcome to my personal portfolio
+This website showcases my profile, technical skills, education, projects, achievements, and experience.
+## About the Project
 
-Responsive personal portfolio using HTML, CSS, and JavaScript.
+A responsive personal portfolio website developed using:
+- HTML5
+- CSS3
+- JavaScript
 
-## Run locally
-1. Extract the ZIP.
-2. Open this folder in Visual Studio Code.
-3. Open `index.html` with the Live Server extension, or open it directly in a browser.
+## Features
+- About Me
+- Education
+- Technical Skills
+- Projects
+- Internship
+- Achievements
+- Contact Information
 
-## Personal details
-The page uses the contact, education, internship, achievements, skills, and project information supplied in the resume image. Review the details before publishing.
-
-## Push to GitHub
-Create a new empty GitHub repository, then run these commands in the VS Code terminal from this folder:
-
-```bash
-git init
-git add .
-git commit -m "Add personal portfolio"
-git branch -M main
-git remote add origin https://github.com/vaishnavi/my-portfolio.git
-git push -u origin main
-```
-
-If your GitHub username or repository name differs, update the remote URL before running `git push`.
-
-## Publish using GitHub Pages
-Repository → Settings → Pages → Deploy from a branch → `main` → `/(root)` → Save.
+# Live Website
+http://127.0.0.1:5500/vaishnavi-portfolio/
